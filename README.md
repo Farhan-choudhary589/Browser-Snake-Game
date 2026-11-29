@@ -5,7 +5,7 @@ The player steers a snake around a 25 × 25 grid, eats food to grow and increase
 
 Project type: Hobby project
 Built with: HTML, CSS, JavaScript, Canvas, and browser localStorage
-Play: [Add your live game link here]
+Play: [[https://drive.google.com/file/d/12TOVXGHjownqbf2WU0DWmtFMBkx7LgLc/view?usp=drive_link]]
 Source: This repository
 Features
 - Keyboard controls using the arrow keys or WASD
@@ -46,3 +46,6 @@ Possible next improvements
 - Improve accessibility with clearer focus states and labels
 - Handle the edge case where no empty grid cells remain for food
 This is an independent hobby project inspired by the classic Nokia 3310 Snake game. It is not an official Nokia product.
+
+Game Link:  https://drive.google.com/file/d/12TOVXGHjownqbf2WU0DWmtFMBkx7LgLc/view?usp=drive_link
+
