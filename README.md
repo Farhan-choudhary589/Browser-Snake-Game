@@ -1,3 +1,4 @@
+<img width="1774" height="887" alt="Modern snake game showcase banner" src="https://github.com/user-attachments/assets/4282b9e4-fe8a-427a-a40e-3af8a1d35ef6" />
 # Browser-Snake-Game
 A small browser game I built as a hobby, inspired by the classic Snake game on the Nokia 3310. I kept the simple, familiar gameplay and added browser-friendly controls and features.
 Project overview
